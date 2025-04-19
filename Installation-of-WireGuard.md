@@ -11,9 +11,8 @@ First, you must create a WireGuard interface with keys. **Take note of the gener
 Next set an address, description and port for this interface:
 
 ````
-# set interfaces wireguard wg01 address 192.168.0.2/30
-... description "road warrior VPN"
-... port 2345
+set interfaces wireguard wg01 address 192.168.0.2/30 description "road warrior VPN"
+set interfaces wireguard wg01 address 192.168.0.2/30 port 2345
 ````
 
 ### Step 3:
