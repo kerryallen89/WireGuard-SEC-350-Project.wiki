@@ -26,30 +26,26 @@ Then, generate a key pair for a peer. Take note of the private key as it is need
 After make a client for your traveler, the allowed ip in this config is the IP it will be assigned on the wg01 network. Use the public key from step 3.
 
 ````
-… peer traveler allowed-ips 192.168.0.10/32
-… peer traveler persistent-keepalive 15
-… peer traveler public-key “<PUBKEYFROMSTEP3>”
+set interfaces wireguard wg01 peer traveler allowed-ips 192.168.0.10/32
+set interfaces wireguard wg01 peer traveler persistent-keepalive 15
+set interfaces wireguard wg01 peer traveler public-key “<PUBKEYFROMSTEP3>”
 ````
 ### Step 5:
-Now install wireguard on the windows client!
-
-```
-Run the exe from the website as admin dummy
-````
+Now install Wireguard on the windows client! To do this, simply download the client from the Wireguard website, then run the installer as an administrator.  
 
 ### Step 6:
 Configure the file like so, use the private key from step three and the public key from step one. The address on the interface should be the same one assigned in step four. The allowedIPs are IPs you want the thing to talk to once it reaches the VPN. The endpoint is the public IP of the server
 
 ````
 [Interface]
-PrivateKey = ...
+PrivateKey = REDACTEDKEYFROMSTEPTHREE
 Address = 192.168.0.10/32
 
 [Peer]
-PublicKey = ...
+PublicKey = REDACTEDKEYFROMSTEPONE
 AllowedIPs = 172.16.200.11/28
 Endpoint = 192.0.2.1:2224
 ````
 
 ### Step 7: 
-set up firewall rules to allow remote wireguard connections into edge, rdp to fw-mgmt out of wg, and rules to allow rdp into mgmt02. 
+Set up firewall rules to allow remote Wireguard connections into edge, rdp to fw-mgmt out of wg, and rules to allow rdp into mgmt02. Initially we wanted to have both management 2 and traveler on the VPN, however, if we did this, there wouldn't be any firewall between the two hosts allowing traffic other than RDP over the tunnel.
