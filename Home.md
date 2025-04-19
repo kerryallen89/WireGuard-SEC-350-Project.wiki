@@ -8,7 +8,7 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 
 ### Video Guide:
 
-[Google Drive Video](https://drive.google.com/file/d/1Zl4YgpvO3vT-FR1PCTP1w0G1sxCKGrw6/view?usp=sharing)
+[Google Drive Video](https://drive.google.com/file/d/1bqHvz3t25MeZZwgT6gpxKnnsbEfT9f9u/view?usp=sharing)
 
 ### WireGuard Installation Walkthrough:
 
