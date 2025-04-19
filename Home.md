@@ -10,3 +10,7 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 
 [video goes here](jdjd)
 
+### WireGuard Installation
+
+[Installation Guide](https://github.com/kerryallen89/WireGuard-SEC-350-Project/wiki/Installation-of-WireGuard)
+
